@@ -1,6 +1,6 @@
 # Crop Expert
 
-**Live demo: [your-demo-link-here](https://your-demo-link-here)**
+**Live demo: [crop-expert.samprat.io](https://crop-expert.samprat.io)**
 (API is hosted on Render's free tier, so the first prediction after a period of inactivity
 can take ~50s while the server wakes up — everything after that is fast.)
 

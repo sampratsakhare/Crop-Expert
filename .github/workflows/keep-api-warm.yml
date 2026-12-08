@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping API
-        run: curl -sS -o /dev/null -w "%{http_code}" https://crop-expert-api.onrender.com/ping
+        run: curl -sS -o /dev/null -w "%{http_code}" https://crop-expert-api-lbvc.onrender.com/ping
 
   keepalive:
     if: github.event.schedule == '0 6 * * *' || github.event_name == 'workflow_dispatch'
